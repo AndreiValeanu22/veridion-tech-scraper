@@ -58,3 +58,7 @@ Output-ul este un JSONL, cate un obiect per domeniu:
 - `output/technologies.jsonl` — rezultate generate.
 - `README.md` — explicatii + analiza.
 
+
+## Rezultate
+- Domenii ok: 189
+- Tehnologii unice: 123
